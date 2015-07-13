@@ -1,3 +1,135 @@
+##VERSION 2##
+
+##Objective:##
+
+YUDA is an app that allows pet-owners to share tips, create groups, and interact with the community.
+
+##Audience:##
+
+The audience of this app will be pet-owners who want personalized advice from other pet-owners. For example, dog-owners will watch videos, pictures, and read tips about dog tips, and cat-owners will view cat tips respectively. My inspiration for this comes from Pinterest and Trusper, both targeting tips for a certain group. Pinterest already contains a category for women's beauty, dog health, and more, but since Trusper focused on one specific group and build a community around it, their userbase is now very large.
+Pinterest has a pretty popular "Pet Health" category, but when it comes to pets, there are so many topics to cover. My app will be a hub where anyone can post any tip related to pets, allowing them to educate themselves and the community.
+
+##Technical:##
+
+**External Services:**
+The app will most likely use Parse as a backend and other Cocoapods as needed:
+   * TPKeyboardAvoiding
+   * FBSDK
+   * Parse Facebook Utils
+   * Chameleon
+
+**Screens:**
+Home/Dashboard:
+
+   * Here, users will be able to explore posts from the community by date, popularity, and (hopefully) specificity (based on the posts the users have liked before).
+   * Users will be able to post their tips in this screen.
+   * Users can scroll up and down to view small snippets of content. Clicking on the snippets will reveal the full content on another screen.
+
+Add Content:
+
+   * Here, users will be able to add images and videos into their text to explain their tips thoroughly.
+   * The add image/video will be linked together where users can hold the capture image button to start recording a video. 
+
+Profile:
+
+   * Users can view their own posts, groups, and friends. 
+   * The profile will also be able to take a profile picture and set an image banner.
+
+Search:
+   
+   * This screen allows users to search in specificity. 
+   * Results of the search will be listed in a collection view similar to the dashboard where users will be able to view the contents of the post on tap.
+
+Messaging (after MVP):
+  
+   * People will be able to post questions and answers on specific categories. 
+
+MVP:
+   * Dashboard
+   * Friends
+   * Profiles
+   * Searching posts
+   * Add image and text posts
+
+**Views, View Controllers, and Other Swift Classes:**
+
+   * YDALoginViewController (custom ParseUI)
+   * YDACreateAccountViewController (custom ParseUI)
+   * YDADashboardViewController
+   * YDAProfileViewController
+   * YDAMessageViewController
+
+   * YDALoginHelper ?
+   * YDAParseHelper
+   * Misc. Categories
+
+**Data Models:**
+   
+User (Parse generated)
+
+Activity (Following Anypic tutorial to add friend system)
+
+Post
+
+   * FromUser : User
+   * Content : PFFile ?? (find out how to save text, image, or video)
+
+Like -> Post
+
+   * FromUser : User
+   * ToPost : Post
+
+Like -> Comment
+
+   * FromUser : User
+   * ToComment : Post
+
+Comment
+
+   * FromUser : User
+   * ToPost : Post
+   * Content : String
+
+Flag
+
+   * FromUser : User
+   * ToPost : Post
+
+##Experience:##
+
+John Doe opens up the app for the first time, greeted by a login screen that allows them to login through Facebook, Twitter, or a custom account. He then enters the dashboard where he can view posts sorted by popularity, date, or specificity. He scrolls through the dashboard, looking at all the interesting posts. Suddenly, he remembers how his dog loved one kind of food! He quickly taps on the post button and submits a post showing a picture of the dog food as well as a brief explanation. With a quick activity wheel, John is sent back to the dashboard, where he can view his new post. Waves of elation flow through his system as people start to comment and like his post. Comments like "OMG! My dog is in love with me now after giving him this food." make John a happy person. He then checks the topics section where he is able to post questions and answers for other people. 
+
+##MVP Milestones:##
+
+1. Week 4:
+   * Add login feature (with Facebook and(?) Twitter integration) --> 1 day
+   * Finish Parse data models and have a brief Sketch of the storyboard. --> 1 day
+   * Finalize any ideas that I may think of. --> 1 day?
+   * Setup all the storyboard scenes and create the necessary classes to connect them. --> 2-3 days
+   * Finish a "tutorial" for a new user (scrolling slide view in the login screen?) --> 2-3 days
+2. Week 5:
+   * Finish UI & logic of all scenes -- Immediately test UX flow with 5 users. --> 3-4 days
+   * Dashboard --> 2 days
+   * Add feature for users to post tips --> 2 days
+   * User profiles --> 1-2 days
+   * Get started on camera, video, and text media upload --> 1 day
+   * **MVP finished**
+3. Week 6:
+   * Adding friends and creating groups --> 5 days
+   * Finish post media features --> 1 day
+   * 
+4. Week 7:
+   * Topics / Messaging / Q&A feature --> 5 days
+   * Polish --> 1-2 days
+5. Week 8:
+   * No more major changes, just polish + ship
+   * Website: (very simple) landing page --> 1 day
+
+MVP should take around 1.5 weeks, the app should be finished in the remaining 4.5 weeks.
+
+
+
+
 ##Objective:##
 
 YUDA is an app that provides an on-the-go social platform for pets, pet-owners, and pet-lovers to interact with each other.
