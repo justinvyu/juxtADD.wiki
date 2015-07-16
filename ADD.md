@@ -1,3 +1,89 @@
+##Objective:##
+
+Juxt is an app that lets people see progress and change visually in their projects.
+
+##Audience:##
+
+The target userbase of this app will first be hobbyists, as they make projects in their freetime and need a platform and utility to share their projects to other easily.
+Afterwards, I will probably branch out to other users since the app can be used for pretty much anything. For example, many people take pictures of their house being remodeled, so they can see the change over time. 
+
+##Technical:##
+
+**External Services:**
+The app will most likely use Parse as a backend and other Cocoapods as needed:
+   * TPKeyboardAvoiding
+   * FBSDK
+   * Realm
+   * Parse Facebook Utils
+   * Fabric
+   * FlatUIKit
+
+**Screens:**
+
+Landing (after MVP):
+   * The user will be greeted with a facebook, twitter, and email signin. However, they can also choose to not sign up/in and simply have a private account.
+   * The screen will also provide information on why signing up is beneficial.
+ 
+Home / Feed:
+   * The user can see all of their projects here, with the starting date.
+   * They can also see a slide view of all of the images associated with the project.
+   * (After MVP) The user will be able to view other people's projects, and a profile image as well as the user's name will be on each project.
+   * The first time a person enters the home screen, they will be prompted to add a new Juxt. They can either click the created button or the button on the top-right. (Will probably find some better way to limit choice here)
+   * On the navbar, there will be a search function where people can search for keywords inside each project.
+
+Profile:
+   * The user can see all of their own Juxts, and they are able to see the number of followers they have. It will have their full name as well as a small tagline.
+   * The user can click on the other person's profile image to follow them.
+   * (After MVP) The user will be able to sort their own Juxts by time ascending or descending.
+
+Juxt:
+   * Inside a Juxt, a user will learn when it was started, who it was by, and a short description.
+   * Below, there will be a "timeline" of photos ordered by most recent. The photos will be accompanied by a short caption. For the person who made the Juxt, there will be an add icon at the top-right where you can add a photo to the Juxt. 
+   * One of the main features, the side by side image to share to Facebook/Twitter, can be "activated" using a Compare button where they can choose any two images to merge/compare.
+
+Add Juxt:
+   * Lets the user add a description and take their first picture of their project.
+
+MVP:
+   * No login
+   * Be able to make a Juxt, add to a Juxt, and post a merged image of before and after to Facebook.
+   * Be able to sort through your own Juxts.
+
+**Views, View Controllers, and Other Swift Classes:**
+
+   * JXTLandingViewController
+   * JXTCreateAccountViewController
+   * JXTHomeTableViewController
+   * JXTProfileViewController
+   * JXTJuxtViewController
+   * JXTAddJuxtViewController
+   * JXTImageTakerViewController
+
+   * JXTLoginHelper ?
+   * JXTParseHelper
+   * Misc. Categories
+
+**Data Models:**
+   
+User (Parse generated)
+
+Juxt
+   * (After MVP) fromUser
+   * createdAt
+Photo (inside a Juxt)
+   * fromJuxt -> Juxt
+   * title : String 
+   * description ? : String
+(After MVP) 
+
+##Experience:##
+
+
+
+##MVP Milestones:##
+
+
+
 ##VERSION 2##
 
 ##Objective:##
