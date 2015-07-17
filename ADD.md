@@ -74,6 +74,7 @@ Photo (inside a Juxt)
    * fromJuxt -> Juxt
    * title : String 
    * description ? : String
+   * createdAt : Date
 (After MVP) 
 
 ##Experience:##
