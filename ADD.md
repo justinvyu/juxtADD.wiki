@@ -86,7 +86,7 @@ Photo (inside a Juxt)
    * ~~Finish Parse data models and have a brief Sketch of the storyboard. --> 1 day~~
    * ~~Finalize any ideas that I may think of. --> 1 day?~~
    * ~~Setup all the storyboard scenes and create the necessary classes to connect them. --> 2-3 days~~
-   * Be able to upload photos and Juxts
+   * Be able to upload photos and ~~Juxts~~
 2. Week 5:
    * Home screen working --> 2 days
    * Individual Juxt screen working --> 1 day
