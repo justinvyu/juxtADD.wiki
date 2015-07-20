@@ -83,24 +83,21 @@ Photo (inside a Juxt)
 
 ##MVP Milestones:##
 1. Week 4:
-   * Finish Parse data models and have a brief Sketch of the storyboard. --> 1 day
-   * Finalize any ideas that I may think of. --> 1 day?
-   * Setup all the storyboard scenes and create the necessary classes to connect them. --> 2-3 days
+   * ~~Finish Parse data models and have a brief Sketch of the storyboard. --> 1 day~~
+   * ~~Finalize any ideas that I may think of. --> 1 day?~~
+   * ~~Setup all the storyboard scenes and create the necessary classes to connect them. --> 2-3 days~~
    * Be able to upload photos and Juxts
 2. Week 5:
-   * Finish UI & logic of all scenes -- Immediately test UX flow with 5 users. --> 3-4 days
-   * Dashboard --> 2 days
-   * Add feature for users to post tips --> 2 days
-   * User profiles --> 1-2 days
-   * Get started on camera, video, and text media upload --> 1 day
-   * **MVP finished**
+   * Home screen working --> 2 days
+   * Individual Juxt screen working --> 1 day
+   * Photo stitching --> 2 days
+   * **MVP finished** (test with users)
 3. Week 6:
-   * Adding friends and creating groups --> 5 days
-   * Finish post media features --> 1 day
-   * 
+   * Time lapse video from photos? --> 1 - 2 days
+   * Add login, signup, and allow users to look at other people's Juxts --> 3 days
+   * Test with users
 4. Week 7:
-   * Topics / Messaging / Q&A feature --> 5 days
-   * Polish --> 1-2 days
+   * Polish & Test with users
 5. Week 8:
    * No more major changes, just polish + ship
    * Website: (very simple) landing page --> 1 day
