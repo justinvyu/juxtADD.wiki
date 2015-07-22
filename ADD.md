@@ -88,8 +88,9 @@ Photo (inside a Juxt)
    * ~~Setup all the storyboard scenes and create the necessary classes to connect them. --> 2-3 days~~
    * ~~Be able to upload photos and Juxts~~
 2. Week 5:
-   * Home screen working --> 2 days
+   * ~~Home screen working --> 2 days~~
    * Individual Juxt screen working --> 1 day
+   * Comparing images --> 1-2 days?
    * Photo stitching --> 2 days
    * **MVP finished** (test with users)
 3. Week 6:
