@@ -1,6 +1,6 @@
 ##Objective:##
 
-Juxt is an app that lets people see progress and change visually in their projects.
+Juxt is an app that lets people see progress and change visually in their life.
 
 ##Audience:##
 
