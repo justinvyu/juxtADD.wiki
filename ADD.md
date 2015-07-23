@@ -90,7 +90,7 @@ Photo (inside a Juxt)
 2. Week 5:
    * ~~Home screen working --> 2 days~~
    * ~~Individual Juxt screen working --> 1 day~~
-   * Comparing images --> 1-2 days?
+   * ~~Comparing images --> 1-2 days?~~
    * Photo stitching --> 2 days
    * **MVP finished** (test with users)
 3. Week 6:
