@@ -94,6 +94,7 @@ Photo (inside a Juxt)
    * Photo stitching --> 2 days
    * **MVP finished** (test with users)
 3. Week 6:
+   * Add Photo-add feature into the Juxt creation process
    * Time lapse video from photos? --> 1 - 2 days
    * Add login, signup, and allow users to look at other people's Juxts --> 3 days
    * Test with users
