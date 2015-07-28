@@ -91,6 +91,7 @@ Photo (inside a Juxt)
    * ~~Home screen working --> 2 days~~
    * ~~Individual Juxt screen working --> 1 day~~
    * ~~Comparing images --> 1-2 days?~~
+   * ~~Allow the user to see full screen images in the Juxt screen by tapping on them~~
    * Photo stitching --> 2 days
    * **MVP finished** (test with users)
 3. Week 6:
