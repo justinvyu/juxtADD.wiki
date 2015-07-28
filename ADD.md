@@ -95,7 +95,7 @@ Photo (inside a Juxt)
    * **MVP finished** (test with users)
 3. Week 6:
    * ~~Add Photo-add feature into the Juxt creation process~~
-   * Create the tabbar in the juxt screen for comparison / timeline viewing
+   * ~~Create the tabbar in the juxt screen for comparison / timeline viewing~~
    * Time lapse video from photos? --> 1 - 2 days
    * Add login, signup, and allow users to look at other people's Juxts --> 3 days
    * Test with users
