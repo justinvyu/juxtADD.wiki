@@ -92,16 +92,18 @@ Photo (inside a Juxt)
    * ~~Individual Juxt screen working --> 1 day~~
    * ~~Comparing images --> 1-2 days?~~
    * ~~Allow the user to see full screen images in the Juxt screen by tapping on them~~
-   * Photo stitching --> 2 days
+   * ~~Photo stitching --> 2 days~~
    * **MVP finished** (test with users)
 3. Week 6:
    * ~~Add Photo-add feature into the Juxt creation process~~
-   * ~~Create the tabbar in the juxt screen for comparison / timeline viewing~~
    * Time lapse video from photos? --> 1 - 2 days
-   * Add login, signup, and allow users to look at other people's Juxts --> 3 days
+   * ~~Add login, signup, and allow users to look at other people's Juxts --> 3 days~~
    * Test with users
+   * ~~Facebook sharing~~
 4. Week 7:
    * Polish & Test with users
+   * Twitter sharing
+   * Horizontal image edge case
 5. Week 8:
    * No more major changes, just polish + ship
    * Website: (very simple) landing page --> 1 day
