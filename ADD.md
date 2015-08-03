@@ -96,14 +96,16 @@ Photo (inside a Juxt)
    * **MVP finished** (test with users)
 3. Week 6:
    * ~~Add Photo-add feature into the Juxt creation process~~
-   * Time lapse video from photos? --> 1 - 2 days
    * ~~Add login, signup, and allow users to look at other people's Juxts --> 3 days~~
-   * Test with users
+   * ~~Test with users~~
    * ~~Facebook sharing~~
 4. Week 7:
-   * Polish & Test with users
-   * Twitter sharing
-   * Horizontal image edge case
+   * SHIP TO TEST FLIGHT ASAP, POST ON FORUMS
+   * Change compare view to what Jordan suggested, then test with users --> 1 day
+   * Fix scrollview so that you can click on it to move to the Juxt View --> <1 hour
+   * Twitter sharing --> 2 days
+   * Horizontal image edge case ?
+   * Time lapse video from photos? --> 1 - 2 days
 5. Week 8:
    * No more major changes, just polish + ship
    * Website: (very simple) landing page --> 1 day
