@@ -103,6 +103,8 @@ Photo (inside a Juxt)
    * SHIP TO TEST FLIGHT ASAP, POST ON FORUMS
    * ~~Change compare view to what Jordan suggested, then test with users --> 1 day~~
    * ~~Fix Juxt model so that it loads in the beginning, and tie each Juxt's photos to the Juxt itself --> 1-2 hours~~
+   * View Will Appear to load Juxts w/ pictures again --> 1 hour?
+   * Facebook share / save to camera roll --> 30 minutes?
    * Fix scrollview so that you can click on it to move to the Juxt View --> <1 hour
    * Twitter sharing --> 2 days
    * Horizontal image edge case ?
