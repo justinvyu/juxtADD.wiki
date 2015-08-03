@@ -101,7 +101,8 @@ Photo (inside a Juxt)
    * ~~Facebook sharing~~
 4. Week 7:
    * SHIP TO TEST FLIGHT ASAP, POST ON FORUMS
-   * Change compare view to what Jordan suggested, then test with users --> 1 day
+   * ~~Change compare view to what Jordan suggested, then test with users --> 1 day~~
+   * ~~Fix Juxt model so that it loads in the beginning, and tie each Juxt's photos to the Juxt itself --> 1-2 hours~~
    * Fix scrollview so that you can click on it to move to the Juxt View --> <1 hour
    * Twitter sharing --> 2 days
    * Horizontal image edge case ?
